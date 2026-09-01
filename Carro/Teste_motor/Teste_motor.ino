@@ -1,7 +1,7 @@
-#define motorE1 8
-#define motorE2 9
-#define velocidadeE 12
-#define velocidadeD 13
+#define motorE1 3
+#define motorE2 4
+#define velocidadeE 2
+#define velocidadeD  7
 
 void setup() {
   pinMode( motorE1, OUTPUT );
@@ -11,16 +11,16 @@ void setup() {
 }
 
 void loop() {
-  
-  //Para parar a execução
-  while ( true ) {
-    // Não tem uma função específica para isso, ent tem que entrar em um loop infinito
-  }
+  frente();
+  // //Para parar a execução
+  // while ( true ) {
+  //   // Não tem uma função específica para isso, ent tem que entrar em um loop infinito
+  // }
 }
 
 void frente() {
-  analogWrite( velocidadeE, 250 );  //Velocidade a definir ( 250 é o máximo )
-  analogWrite( velocidadeD, 250 );
+  digitalWrite( velocidadeE, HIGH );
+  digitalWrite( velocidadeD, HIGH );
 
   digitalWrite( motorE1, HIGH );
   digitalWrite( motorE2, LOW );

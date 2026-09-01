@@ -1,6 +1,6 @@
-#define PinOUT 8 //Definição do Pino OUT na entrada digital 8
-#define PinS2  9 //Definição do Pino S2 na entrada digital 9
-#define PinS3 10 //Definição do Pinto S3 na entrada digital 10
+#define PinOUT 10 //Definição do Pino OUT na entrada digital 8
+#define PinS2  11 //Definição do Pino S2 na entrada digital 9
+#define PinS3 12 //Definição do Pinto S3 na entrada digital 10
 
 int red;//Declaração da variável que representará a cor vermelha
 int green; //Declaração da variável que representará a cor verde
